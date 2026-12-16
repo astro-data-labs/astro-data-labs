@@ -46,10 +46,6 @@ Shared packages are not a staging area for public npm releases. When code become
 
 Graduation preserves the research artifact and its provenance. A Graduated experiment stays in the Lab with its history, observations, and a link to the resulting Public package or standalone tool. The resulting project should link back to the experiment so readers can trace its origin. Graduation permits continued Lab work, including alternative approaches and new questions; it does not freeze or remove the experiment.
 
-## Author thesis
-
-The original author, Artemii Rachev, is exploring the position that web projects benefit from a monorepository with Astro as their web foundation. This Author thesis is an evolving position, not repository policy. The experiments provide evidence with which to examine it. Contributors and readers can disagree with it, and each team retains its own architecture decisions.
-
 ## Development and the Experiment contract
 
 Use Git and [devenv](https://devenv.sh/) to enter the repository's configured development shell:
