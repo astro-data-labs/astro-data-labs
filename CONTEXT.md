@@ -88,10 +88,6 @@ An experiment that has produced or inspired a standalone open-source project whi
 **Archived**:
 An experiment retained for historical context that is no longer expected to run or receive development.
 
-**Author thesis**:
-The original author's evolving position that web projects benefit from a monorepository with Astro as the web foundation. The lab advances this position through working experiments; a future organization may articulate and steward the broader thesis.
-_Avoid_: Repository policy, proven universal rule
-
 **Research artifact**:
 A preserved demonstration that suggests an approach to Astro site developers and makes its trade-off visible through direct interaction.
 _Avoid_: End-user tool, production service
