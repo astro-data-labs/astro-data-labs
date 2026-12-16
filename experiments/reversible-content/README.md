@@ -1,6 +1,6 @@
 # Reversible content
 
-Status: **Exploring**. Implements [Experiment request #18](https://github.com/kvazzie/astro-data-labs/issues/18).
+Status: **Exploring**. Implements [Experiment request #18](https://github.com/astro-data-labs/astro-data-labs/issues/18).
 
 Can an Astro project switch between database-backed Content Collections and local content files, using one Drizzle-derived contract, while exporting a portable SQLite file for a sibling project?
 

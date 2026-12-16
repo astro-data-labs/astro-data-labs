@@ -2,11 +2,13 @@
 
 Astro Data Labs is an open, community-driven Experiment index for Astro data pipelines, architecture, and infrastructure. The Lab brings independent, executable experiments into one monorepository so readers can compare approaches, inspect their trade-offs, and take an individual experiment as a starting point for their own work.
 
+This repository is the Lab index inside the [`astro-data-labs`](https://github.com/astro-data-labs) GitHub organization, transferred from the personal account on 2026-12-16; old `kvazzie/astro-data-labs` URLs redirect here. The planned move to one repository per Experiment, with common repositories only for categories of comparable experiments, is tracked in [#23](https://github.com/astro-data-labs/astro-data-labs/issues/23). Until that extraction is complete, experiments remain under [`experiments/`](experiments/).
+
 An Experiment investigates one concrete Astro data problem or opportunity. It includes code you can run, a sample or demonstration with an observable result, and an explanation of what the result shows and where the approach stops working. The Lab does not prescribe a universal architecture or promise production support or compatibility.
 
 ## Browse the Experiment index
 
-The [public Lab index](https://kvazzie.github.io/astro-data-labs/) introduces the Lab, its experiments, and contribution routes without requiring a clone. This README remains the canonical long-form documentation.
+The [public Lab index](https://astro-data-labs.github.io/astro-data-labs/) introduces the Lab, its experiments, and contribution routes without requiring a clone. This README remains the canonical long-form documentation.
 
 Start with an experiment's question and status. Follow its documentation to run the sample, compare the observed result with the stated goal, and read its limitations before adapting the approach to your project. An experiment may demonstrate an application, package, pipeline, architecture, or infrastructure idea. It does not have to deploy online to belong in the index.
 
@@ -53,7 +55,7 @@ The original author, Artemii Rachev, is exploring the position that web projects
 Use Git and [devenv](https://devenv.sh/) to enter the repository's configured development shell:
 
 ```sh
-git clone https://github.com/kvazzie/astro-data-labs.git
+git clone https://github.com/astro-data-labs/astro-data-labs.git
 cd astro-data-labs
 devenv shell
 pnpm install
@@ -64,7 +66,7 @@ Entering the shell restores the agent skills recorded in `skills-lock.json`.
 Existing clones of `kvazzie/astro-duckdb-inspector` still work through GitHub's rename redirect. Update their remote to the canonical URL:
 
 ```sh
-git remote set-url origin https://github.com/kvazzie/astro-data-labs.git
+git remote set-url origin https://github.com/astro-data-labs/astro-data-labs.git
 ```
 
 Every Experiment project implements the same commands:
@@ -117,30 +119,30 @@ The terminal demonstration builds both routes over two authors and three posts, 
 
 ## Contributing
 
-To propose a new experiment, open an [Experiment request](https://github.com/kvazzie/astro-data-labs/issues/new?template=experiment_request.yml). Explain the Astro data problem or opportunity, proposed response, observable result, trade-offs, and non-goals. Requests are evaluated on whether they pose a concrete question and can demonstrate evidence within the Lab's boundaries.
+To propose a new experiment, open an [Experiment request](https://github.com/astro-data-labs/astro-data-labs/issues/new?template=experiment_request.yml). Explain the Astro data problem or opportunity, proposed response, observable result, trade-offs, and non-goals. Requests are evaluated on whether they pose a concrete question and can demonstrate evidence within the Lab's boundaries.
 
 An Experiment request is welcome before substantial work. You may also submit an explanatory pull request directly when it describes the problem and evidence. Use the [pull request guidance](.github/pull_request_template.md) to include purpose, run instructions, a sample, observations from running it, and remaining limitations. Keep public documentation and experiment interfaces in English, keep experiment-specific code with its project, and satisfy the Experiment contract.
 
-Use a [Feature request](https://github.com/kvazzie/astro-data-labs/issues/new?template=feature_request.yml) to change repository functionality or an existing experiment. This keeps new Experiment proposals distinct from improvements to work already in the Lab.
+Use a [Feature request](https://github.com/astro-data-labs/astro-data-labs/issues/new?template=feature_request.yml) to change repository functionality or an existing experiment. This keeps new Experiment proposals distinct from improvements to work already in the Lab.
 
-Use [Discussions](https://github.com/kvazzie/astro-data-labs/discussions) for early thinking, design conversations, community examples, and help:
+Use [Discussions](https://github.com/astro-data-labs/astro-data-labs/discussions) for early thinking, design conversations, community examples, and help:
 
 | Category | Use it for |
 | --- | --- |
-| [Ideas](https://github.com/kvazzie/astro-data-labs/discussions/categories/ideas) | Explore an idea before proposing a concrete Experiment or Feature request. |
-| [Architecture](https://github.com/kvazzie/astro-data-labs/discussions/categories/architecture) | Compare data pipeline, architecture, and infrastructure decisions and their trade-offs. |
-| [Show and tell](https://github.com/kvazzie/astro-data-labs/discussions/categories/show-and-tell) | Share experiments, observations, and projects built from Lab work. |
-| [Q&A](https://github.com/kvazzie/astro-data-labs/discussions/categories/q-a) | Ask how to run, understand, or adapt an experiment. Answers can be marked as accepted. |
+| [Ideas](https://github.com/astro-data-labs/astro-data-labs/discussions/categories/ideas) | Explore an idea before proposing a concrete Experiment or Feature request. |
+| [Architecture](https://github.com/astro-data-labs/astro-data-labs/discussions/categories/architecture) | Compare data pipeline, architecture, and infrastructure decisions and their trade-offs. |
+| [Show and tell](https://github.com/astro-data-labs/astro-data-labs/discussions/categories/show-and-tell) | Share experiments, observations, and projects built from Lab work. |
+| [Q&A](https://github.com/astro-data-labs/astro-data-labs/discussions/categories/q-a) | Ask how to run, understand, or adapt an experiment. Answers can be marked as accepted. |
 
 The repository accepts squash merges for pull requests.
 
 Filing a request does not select it for implementation. Requests remain ordinary GitHub Issues until maintainers select them into the GitHub Project Roadmap. The Roadmap represents selected work, not a manual list of promised experiments or releases.
 
-The [Lab Roadmap Project](https://github.com/users/kvazzie/projects/5/views/2) plans selected Lab and Experiment work together. `Scope` distinguishes `Lab` from `Experiment`; Experiment items name the existing Experiment in the issue. `Status` tracks `Todo`, `In Progress`, and `Done`, while `Target date` provides the Roadmap's scheduling field. Leave dates unset until maintainers choose them. Add requests only after an explicit selection decision, and do not automatically add every new issue.
+The [Lab Roadmap Project](https://github.com/orgs/astro-data-labs/projects/1/views/2) plans selected Lab and Experiment work together. `Scope` distinguishes `Lab` from `Experiment`; Experiment items name the existing Experiment in the issue. `Status` tracks `Todo`, `In Progress`, and `Done`, while `Target date` provides the Roadmap's scheduling field. Leave dates unset until maintainers choose them. Add requests only after an explicit selection decision, and do not automatically add every new issue.
 
 A large Experiment can later move its selected work into a dedicated Project. Keep the same issues and their history, link that Project from the Experiment's documentation, and remove the transferred items from the Lab Project to avoid duplicate planning. A separate Project is not required for every Experiment.
 
-The [Reversible content Experiment](experiments/reversible-content/) implements [request #18](https://github.com/kvazzie/astro-data-labs/issues/18). Its observations compare database-backed loading, local files, and a derived SQLite export without prescribing which input should own the records.
+The [Reversible content Experiment](experiments/reversible-content/) implements [request #18](https://github.com/astro-data-labs/astro-data-labs/issues/18). Its observations compare database-backed loading, local files, and a derived SQLite export without prescribing which input should own the records.
 
 ## Build and publish the Lab index
 
@@ -156,7 +158,7 @@ The command copies the site into `dist/lab-index/`, replacing the previous outpu
 
 The [Lab index workflow](.github/workflows/lab-index.yml) builds and uploads the static artifact on pull requests. A push to `main` builds and deploys it to GitHub Pages. Maintainers can repeat a deployment by running the workflow manually against `main`. Other branches only build the artifact. This workflow is separate from the root Experiment build and check contract.
 
-In the repository's **Settings → Pages**, select **GitHub Actions** as the publishing source. Deployments use the `github-pages` environment; its protection rules must allow `main`. The published entrance is <https://kvazzie.github.io/astro-data-labs/>. Experiment runtimes are run locally through their own instructions.
+In the repository's **Settings → Pages**, select **GitHub Actions** as the publishing source. Deployments use the `github-pages` environment; its protection rules must allow `main`. The published entrance is <https://astro-data-labs.github.io/astro-data-labs/>. Experiment runtimes are run locally through their own instructions.
 
 ## License and contribution terms
 
