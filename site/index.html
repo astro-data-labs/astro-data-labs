@@ -36,7 +36,7 @@
             <p class="eyebrow">Questions you can run</p>
             <h2 id="experiments-title">Experiment index</h2>
           </div>
-          <span class="index-count">02 Experiments</span>
+          <span class="index-count">03 Experiments</span>
         </div>
         <p class="section-intro">Independent, forkable projects with code, an observable result, and documented limits. An Experiment's status describes its investigation, not its production readiness.</p>
 
@@ -85,6 +85,29 @@
           <div class="experiment-links">
             <a class="primary-link" href="https://github.com/astro-data-labs/astro-data-labs/tree/main/experiments/reversible-content#run-it">Run instructions <span aria-hidden="true">↗</span></a>
             <a href="https://github.com/astro-data-labs/astro-data-labs/tree/main/experiments/reversible-content">Documentation and code <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="experiment" aria-labelledby="vcard-title">
+          <div class="experiment-heading">
+            <p class="eyebrow">Contacts / vCard</p>
+            <span class="status">Exploring</span>
+          </div>
+          <h3 id="vcard-title">vCard contacts</h3>
+          <p class="question">Can one Astro content source drive contact pages, downloadable .vcf files, and QR business cards, with existing .vcf files imported back without loss?</p>
+          <p>A static company site whose canonical contact model generates h-card pages with direct actions, per-contact and combined .vcf files, jCard, JSON-LD, and three QR variants. This Experiment lives in its own organization repository.</p>
+          <dl class="experiment-notes">
+            <div>
+              <dt>Observable result</dt>
+              <dd>Two contacts round-trip between .vcf (3.0 and 4.0) and the collection with an empty field-level diff, including Cyrillic folding. QR payloads are compared by size and module density.</dd>
+            </div>
+            <div>
+              <dt>Current limits</dt>
+              <dd>Real-device QR scanning and client .vcf import are documented checklists, not yet run. The feedback form needs an external endpoint. xCard, RDF, FOAF, and CardDAV input are deferred as issues in the Experiment repository.</dd>
+            </div>
+          </dl>
+          <div class="experiment-links">
+            <a class="primary-link" href="https://github.com/astro-data-labs/vcard-contacts#run-it">Run instructions <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/astro-data-labs/vcard-contacts">Documentation and code <span aria-hidden="true">↗</span></a>
           </div>
         </article>
         <p class="index-note">Experiments are peers, not ranked recommendations. They can be Exploring, Concluded, Graduated, or Archived. <a href="https://github.com/astro-data-labs/astro-data-labs#browse-the-experiment-index">Read the status definitions.</a></p>

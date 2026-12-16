@@ -16,6 +16,7 @@ Start with an experiment's question and status. Follow its documentation to run 
 | --- | --- | --- | --- |
 | DuckDB content inspector | Can Astro's generated content store provide SQL visibility for inspecting collections, schema drift, and references during a Content-first launch? | Exploring | [Run the experiment](experiments/duckdb-content-inspector/) |
 | Reversible content | Can Drizzle-derived validation preserve records between database-backed Astro collections and local files, with a SQLite export for a sibling project? | Exploring | [Run the experiment](experiments/reversible-content/) |
+| vCard contacts | Can one Astro content source drive contact pages, downloadable `.vcf` files, and QR business cards, with existing `.vcf` files imported back without loss? | Exploring | [Run the experiment](https://github.com/astro-data-labs/vcard-contacts#run-it) |
 
 Experiment parity means that navigation, commands, and documentation treat experiments as peers. The first experiment does not define the Lab's scope, and the index does not rank experiments as preferred solutions. Each experiment must explain its own purpose and evidence.
 
