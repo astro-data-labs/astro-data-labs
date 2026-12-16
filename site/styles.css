@@ -23,7 +23,7 @@ p, h1, h2, h3, dl { margin: 0; }
 .lab-mark { padding: 3px 9px; background: #20313d; color: #fff; font-family: monospace; font-size: 20px; }
 .site-header nav, .site-footer div { display: flex; flex-wrap: wrap; gap: 24px; }
 .site-header nav a { color: inherit; font-size: 14px; }
-.intro { padding-block: 76px 64px; display: grid; grid-template-columns: 1.35fr 1fr; column-gap: 72px; align-items: start; }
+.intro { padding-block: 76px 64px; display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; }
 .eyebrow { font-family: monospace; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 h1 { font-size: clamp(42px, 6vw, 68px); font-weight: 750; line-height: 1.08; letter-spacing: -0.055em; margin-block: 18px 24px; }
 .lede { font-size: 19px; color: var(--muted); max-width: 560px; }
