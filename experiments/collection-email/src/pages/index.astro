@@ -1,0 +1,46 @@
+---
+import { render } from 'astro:content';
+import { Card } from '../Card';
+import { stories } from '../stories';
+
+const items = await stories(Astro.site!);
+---
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Coastal notes · Email prototype</title>
+  </head>
+  <body>
+    <header>ASTRO DATA LABS / EMAIL PROTOTYPE</header>
+    <h1>Coastal notes</h1>
+    <p>{items.length} published stories · Links in the emails use the example production origin.</p>
+    <main>
+      <section>
+        <h2>Website</h2>
+        {items.map(({ card }) => <Card {...card} href={new URL(card.href).hash} />)}
+      </section>
+      {['shared', 'compact'].map(layout => (
+        <section>
+          <h2>{layout === 'shared' ? 'A · Shared card' : 'B · Email layout'}</h2>
+          <iframe title={layout} src={'/' + layout + '.html'}></iframe>
+          <a href={'/' + layout + '.html'}>Open HTML</a> · <a href={'/' + layout + '.txt'}>Plain text</a>
+        </section>
+      ))}
+    </main>
+    {items.map(async ({ post }) => {
+      const { Content } = await render(post);
+      return <article id={post.id}><h2>{post.data.title}</h2><Content /></article>;
+    })}
+  </body>
+</html>
+<style>
+  body { margin: 4vw auto; padding: 0 4vw; max-width: 1400px; background: #f2f5ef; color: #163433; }
+  header, a { font: bold 14px system-ui; color: #00665d; }
+  h1 { font-size: clamp(36px, 6vw, 72px); margin: 20px 0 0; }
+  main { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 18px; }
+  section { background: white; padding: 20px; }
+  iframe { border: 0; width: 100%; height: 420px; }
+  article { padding: 1em; max-width: 60ch; }
+  article:target { background: #fceabb; }
+</style>

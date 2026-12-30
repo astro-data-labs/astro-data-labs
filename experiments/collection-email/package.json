@@ -1,0 +1,23 @@
+{
+  "name": "@astro-data-labs/collection-email",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "check": "astro check && astro build && node check.mjs"
+  },
+  "dependencies": {
+    "react-email": "6.11.23",
+    "@astrojs/react": "5.0.7",
+    "astro": "6.4.8",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}
